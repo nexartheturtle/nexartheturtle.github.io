@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nexartheturtle.twa",
+        "sha256_cert_fingerprints": ["5F:FA:B7:53:90:EC:C8:99:15:29:E4:F5:77:10:A7:FE:6F:79:88:BF:C6:EF:D8:F1:12:5C:BA:D0:34:78:08:88"]
+      }
+    }]
